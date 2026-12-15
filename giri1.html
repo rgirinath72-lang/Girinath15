@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GameZone</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0b0b18;
+            color: white;
+        }
+
+        header {
+            background: #15152b;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #00f7ff;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #00f7ff;
+        }
+
+        .hero {
+            height: 400px;
+            padding: 100px 60px;
+            background: linear-gradient(
+                90deg, #111128, #30205c
+            );
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            color: #00f7ff;
+        }
+
+        .hero p {
+            margin: 20px 0;
+            font-size: 18px;
+        }
+
+        button {
+            background: #00f7ff;
+            color: black;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .games {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .games h2 {
+            margin-bottom: 30px;
+            color: #00f7ff;
+        }
+
+        .game-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #1c1c35;
+            width: 250px;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            margin: 15px;
+        }
+
+        footer {
+            background: #15152b;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">GAMEZONE 🎮</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#games">Games</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>WELCOME TO GAMEZONE</h1>
+    <p>Play Your Favorite Games. Enjoy Your Gaming World!</p>
+    <button onclick="location.href='#games'">
+        Explore Games
+    </button>
+</section>
+
+<section class="games" id="games">
+
+    <h2>POPULAR GAMES</h2>
+
+    <div class="game-container">
+
+        <div class="card">
+            <img src="https://placehold.co/250x140/202040/00f7ff?text=Action+Game">
+            <h3>Action Game</h3>
+            <button>Play Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://placehold.co/250x140/202040/00f7ff?text=Racing+Game">
+            <h3>Racing Game</h3>
+            <button>Play Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://placehold.co/250x140/202040/00f7ff?text=Adventure+Game">
+            <h3>Adventure Game</h3>
+            <button>Play Now</button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 GAMEZONE | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
